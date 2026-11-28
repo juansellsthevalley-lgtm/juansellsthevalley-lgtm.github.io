@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.6 system-ui, sans-serif;
+  color: #142633;
+  background: #f5f8f8;
+  --navy: #0c2633;
+  --deep: #103743;
+  --gold: #f5ca80;
+  --ink: #142633;
+  --link: #145d69;
+  --rule: #c9d9db;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .16em; }
+a:focus-visible { outline: 3px solid #a35a05; outline-offset: 4px; }
+.wrap { width: min(100% - 2rem, 64rem); margin-inline: auto; }
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  min-height: 5rem;
+  padding-block: .75rem;
+}
+
+.brand {
+  color: var(--ink);
+  font: 700 1.35rem/1.1 Georgia, serif;
+  text-decoration: none;
+}
+.brand span { color: #82501b; }
+nav, .footer { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+nav a[aria-current="page"] { font-weight: 700; }
+
+.intro {
+  padding: clamp(2rem, 8vw, 6rem);
+  border-radius: .3rem;
+  color: #edf4f4;
+  background: linear-gradient(120deg, var(--navy) 30%, var(--deep));
+  border-bottom: .3rem solid var(--gold);
+}
+.eyebrow {
+  margin: 0 0 .65rem;
+  color: var(--gold);
+  font-size: .875rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+h1, h2 { font-family: Georgia, serif; line-height: 1.13; }
+h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin: 0; }
+.intro h1 span { color: var(--gold); }
+.lede { max-width: 42rem; font-size: clamp(1.12rem, 2.2vw, 1.35rem); }
+.button {
+  display: inline-block;
+  margin-top: .5rem;
+  padding: .65rem 1rem;
+  border-radius: .2rem;
+  color: var(--navy);
+  background: var(--gold);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { text-decoration: underline; }
+.app, .legal { padding: clamp(1.6rem, 5vw, 3.6rem) 0; }
+.app h2 { margin-top: 0; }
+.legal { border-top: 1px solid var(--rule); }
+.legal h2 { margin-top: 2rem; }
+.app p, .legal p { max-width: 44rem; }
+.footer { border-top: 1px solid var(--rule); padding: 1.25rem 0 2rem; }
